@@ -1,0 +1,25 @@
+Firms by group:
+group
+All four years              290
+One or two years missing     59
+
+Median total assets (Rs crore) by group:
+                          count  median
+group                                  
+All four years              289  9994.0
+One or two years missing     59  8473.0
+
+Firms with gaps above the overall median size: 28 of 59 (47%)
+Mann-Whitney test, gap firms vs complete firms: p = 0.127
+
+Average share of scored years with any adoption (score 1 or more):
+                          count  mean
+group                                
+All four years              290  0.28
+One or two years missing     59  0.33
+
+Which fiscal years are missing for the gap firms:
+FY2021-22    37
+FY2022-23    24
+FY2023-24     2
+FY2024-25    14

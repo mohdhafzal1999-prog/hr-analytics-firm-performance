@@ -1,0 +1,52 @@
+Scored reports: 1319 | firms: 349
+Reports per fiscal year:
+fy
+FY2021-22    312
+FY2022-23    325
+FY2023-24    347
+FY2024-25    335
+
+Consecutive-year pairs observed: 962
+
+Transition table (counts):
+score in year t+1 (columns)    0    1   2  3
+score in year t (rows)                      
+0                            588  102  21  8
+1                             48  111  16  6
+2                             15   10  14  4
+3                              5    2   4  8
+
+Year-to-year changes:
+  Increase: 157 (16%)
+  No change: 721 (75%)
+  Decrease: 84 (9%)
+
+Firm-level adoption patterns, all four fiscal years (349 firms):
+                                          firms share
+Never adopts (always 0)                     167   48%
+Increases only                               88   25%
+Goes up and down                             55   16%
+Decreases only                               24    7%
+Constant adopter (same score every year)     15    4%
+  Firms with any change in score (these identify the fixed-effects estimate): 167 (48%)
+
+Firm-level adoption patterns, FY2021-22 to FY2023-24, the lagged scores used in the models (349 firms):
+                                          firms share
+Never adopts (always 0)                     197   56%
+Increases only                               58   17%
+Decreases only                               26    7%
+Goes up and down                             26    7%
+Constant adopter (same score every year)     24    7%
+Only one scored year                         18    5%
+  Firms with any change in score (these identify the fixed-effects estimate): 110 (32%)
+
+Most common changes (score in t to score in t+1):
+type
+0 to 1    102
+1 to 0     48
+0 to 2     21
+1 to 2     16
+2 to 0     15
+2 to 1     10
+0 to 3      8
+1 to 3      6

@@ -1,0 +1,31 @@
+spec,outcome,coef,se,p,N
+Main: adoption score 0-3 (t-1),roa,0.0096,0.2727,0.9718,980
+Main: adoption score 0-3 (t-1),ln_tobinq,-0.016,0.0234,0.4933,980
+Main: adoption score 0-3 (t-1),ln_rev_per_emp,-0.026,0.0249,0.2955,779
+"Any HR tech or analytics, 0/1 (t-1)",roa,0.042,0.3789,0.9117,980
+"Any HR tech or analytics, 0/1 (t-1)",ln_tobinq,-0.036,0.0354,0.3089,980
+"Any HR tech or analytics, 0/1 (t-1)",ln_rev_per_emp,-0.0388,0.0454,0.3937,779
+"Analytics-specific, 0/1 (t-1)",roa,-0.0989,0.7331,0.8927,980
+"Analytics-specific, 0/1 (t-1)",ln_tobinq,-0.0148,0.0548,0.7864,980
+"Analytics-specific, 0/1 (t-1)",ln_rev_per_emp,-0.0625,0.0689,0.3646,779
+Mention density per 100k words (t-1),roa,-0.0015,0.2658,0.9955,979
+Mention density per 100k words (t-1),ln_tobinq,-0.0152,0.0253,0.5489,979
+Mention density per 100k words (t-1),ln_rev_per_emp,-0.0193,0.0565,0.7321,779
+"Ever disclosed by t-1, 0/1",roa,0.5179,0.448,0.2482,980
+"Ever disclosed by t-1, 0/1",ln_tobinq,-0.0669,0.0463,0.1485,980
+"Ever disclosed by t-1, 0/1",ln_rev_per_emp,-0.0015,0.0723,0.9832,779
+Same-year score (no lag),roa,0.0285,0.2442,0.907,958
+Same-year score (no lag),ln_tobinq,0.0087,0.023,0.7046,958
+Same-year score (no lag),ln_rev_per_emp,-0.0003,0.0278,0.9916,779
+Placebo: score at t+1,roa,0.1863,0.37,0.6151,618
+Placebo: score at t+1,ln_tobinq,-0.0033,0.033,0.9203,618
+Placebo: score at t+1,ln_rev_per_emp,0.0711,0.0627,0.2582,494
+Excluding poor text extraction,roa,0.0062,0.272,0.9818,974
+Excluding poor text extraction,ln_tobinq,-0.0164,0.0235,0.4847,974
+Excluding poor text extraction,ln_rev_per_emp,-0.026,0.0249,0.2955,779
+Small firms (below median size),roa,-0.1133,0.3852,0.769,490
+Small firms (below median size),ln_tobinq,-0.0416,0.0471,0.377,490
+Small firms (below median size),ln_rev_per_emp,-0.0227,0.0484,0.639,401
+Large firms (above median size),roa,0.1727,0.2753,0.5309,490
+Large firms (above median size),ln_tobinq,0.0055,0.0227,0.8087,490
+Large firms (above median size),ln_rev_per_emp,-0.0268,0.0309,0.3877,378

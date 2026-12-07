@@ -1,0 +1,70 @@
+STEP 1 - COMPANY UNIVERSE
+  Rows in company_status: 503 | distinct companies: 402
+  Status counts:
+status
+done             325
+partial          125
+no_links          33
+too_few_years     20
+  Non-financial companies in companies_full: 402
+
+STEP 2 - ANNUAL REPORT COLLECTION (report_log)
+  Download attempts: 1448 | companies: 349
+status     failed    ok   All
+fy                           
+FY2021-22      20   312   332
+FY2022-23      10   325   335
+FY2023-24      10   347   357
+FY2024-25      89   335   424
+All           129  1319  1448
+  Most common failure reasons:
+detail
+unreadable: PDF unreadable (PyMuPDF and pdftotext both faile    82
+unreadable: PDF has 0 pages                                     17
+File is not a zip file (2 link(s) tried)                        10
+HTTP 404 (2 link(s) tried)                                       9
+HTTP 404                                                         7
+File is not a zip file                                           4
+
+STEP 3 - REPORTS SCORED
+  Scored reports: 1319 | companies with at least one scored report: 349
+  Scored reports by fiscal year:
+fy
+FY2021-22    312
+FY2022-23    325
+FY2023-24    347
+FY2024-25    335
+  Companies by number of scored years:
+2     18
+3     41
+4    290
+  Companies with no scored report: 53
+  Company-years still missing (missing_reports.csv): 24
+
+STEP 4 - FINANCIAL AND WORKFORCE DATA (financials.csv)
+  Rows: 1047 | firms: 349
+  Non-missing values by variable:
+    total_assets    1042 of 1047  (100%)
+    total_debt      1041 of 1047  (99%)
+    market_cap      1022 of 1047  (98%)
+    pat             1043 of 1047  (100%)
+    revenue         1042 of 1047  (100%)
+    employees        817 of 1047  (78%)
+    turnover_pct     628 of 1047  (60%)
+    inc_year        1047 of 1047  (100%)
+    promoter_pct    1047 of 1047  (100%)
+
+STEP 5 - MERGE WITH ONE-YEAR-LAGGED ADOPTION
+  Financial firm-years: 1047
+  With a lagged adoption score: 984 firm-years, 349 firms
+  Firm-years by fiscal year (with lagged score):
+year
+2023    312
+2024    325
+2025    347
+  Firm-years with the inputs for each outcome (before control variables):
+    ROA (pat and total_assets)                       981  (348 firms)
+    Tobin's Q (market_cap, total_assets)             981  (348 firms)
+    Revenue per employee (revenue and employees)     779  (319 firms)
+    Turnover (turnover_pct)                          603  (278 firms)
+  Firm-years with all four controls (size, age, leverage, promoter): 980
